@@ -1,7 +1,7 @@
 # Task 1 · Identify the Finding Group
 
-<nav class="scenario-tabs" aria-label="Splunk Enterprise Instant Demo tasks">
-  <a class="active" href="../task-01-identify-the-finding-group/index.md">Task 1 · Identify the group</a>
+<nav class="scenario-tabs" aria-label="Lazarus Simulation">
+  <a class="active" href="../task-01-identify-the-finding-group/index.md">Task 1 · Identify the finding group</a>
   <a href="../task-02-start-the-investigation/index.md">Task 2 · Investigation</a>
   <a href="../task-03-exposure-analytics/index.md">Task 3 · Exposure analytics</a>
   <a href="../task-04-response-actions/index.md">Task 4 · Response actions</a>
@@ -12,7 +12,8 @@ In this task, use Mission Control to find the Slate machine and open its finding
 
 ## Identify the group in Mission Control
 
-**Step 1 — Open Mission Control and the Analyst Queue.** Select **Mission Control** in the Enterprise Security navigation. The Analyst Queue gives analysts one place to review and manage findings and investigations. Set the time range and queue view to match the lab session.
+**Step 1 — Mission Control and Analyst Queue.**
+**Analyst queue** in **Mission Control** automatically loads when we select the Enterprise Security navigation. The Analyst Queue gives analysts one place to review and manage findings and investigations. Set the time range and queue view to match the lab session.
 
 ![Mission Control analyst queue with finding groups](../../../assets/screenshots/step-01-mission-control/01-analyst-queue.png)
 
