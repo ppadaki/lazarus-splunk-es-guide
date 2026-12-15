@@ -24,17 +24,16 @@ This is the Intermediate findings timeline for the investigation. Each yellow it
 
 **Step 6: Inspect the DTrack executable activity.** 
 
-Scroll down to locate **7zFM.dtrack.exe** in Intermediate findings and open its entry to review its displayed time and details.
+Scroll down to locate **7zFM.dtrack.exe** in Intermediate findings and expand the finding to inspect the executable activity behind the timeline entry. The event is associated with the Slate asset and identifies 7zFM.dtrack.exe in the Downloads folder. The detection, Windows Executable in Loaded Modules, flags an executable loaded as a module. Its ATT&CK tags provide context for the type of behavior detected. This is an interesting lead. Note the event timestamps shows at Oct 28, 2026, 13:25
 
 ![DTrack executable activity finding detail](../../../assets/screenshots/step-03-investigation/03-dtrack-finding-detail.png)
 
-The detail capture illustrates executable/module activity associated with the DTrack filename. Confirm the timestamp and any path or process fields in the live record.
+The detail capture illustrates executable/module activity associated with the DTrack filename.
 
-**Step 2.3 — View the automatic DTrack drilldown (optional).** If you open the finding's drilldown link, Splunk may populate a Search view automatically.
+Click on **"View Contributing Events"**, It opens the search tab. Modify the date to 28th Oct as we are interested in the same day. Results are populated now. Scroll right to see the events. We get to know these are sysmon events
 
 ![Search view automatically opened from the DTrack drilldown](../../../assets/screenshots/step-03-investigation/02-automatic-dtrack-drilldown.png)
 
-This is an automatically populated supporting view; no search needs to be entered for this walkthrough. Its query, time range, and results belong to the captured example. Return to Intermediate findings to continue the event timeline.
 
 **Step 2.4 — Inspect the large ICMP traffic entry.** Find **Large ICMP traffic** in Intermediate findings and compare its timestamp with the DTrack activity.
 
