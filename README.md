@@ -15,6 +15,6 @@ mkdocs serve
 
 Source repository: [ppadaki/lazarus-splunk-es-guide](https://github.com/ppadaki/lazarus-splunk-es-guide).
 
-The repository is private. GitHub rejected Pages setup because the current plan does not support Pages for this private repository. To publish the public guide, the repository owner will need a plan that supports Pages for a private source repository or choose to make the repository public.
+The source repository is public and the guide is published with GitHub Pages at https://ppadaki.github.io/lazarus-splunk-es-guide/.
 
 Screenshots are grouped in `docs/assets/screenshots/` by the guide step where they appear.
