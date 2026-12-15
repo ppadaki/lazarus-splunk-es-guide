@@ -1,0 +1,92 @@
+:root {
+  --md-primary-fg-color: #171a2b;
+  --md-primary-fg-color--light: #252b43;
+  --md-accent-fg-color: #f08a24;
+}
+
+.lazarus-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+  gap: 2rem;
+  align-items: center;
+  min-height: 28rem;
+  margin: 1rem 0 3rem;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  overflow: hidden;
+  color: #f7f8ff;
+  background: radial-gradient(circle at 72% 45%, #263b69 0, #12172b 45%, #0c101b 100%);
+  border: 1px solid #39425d;
+  border-radius: 1.1rem;
+}
+
+.lazarus-hero h1 {
+  max-width: 12ch;
+  margin: 0.35rem 0 1rem;
+  color: inherit;
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.05;
+}
+
+.lazarus-hero-copy > p:not(.eyebrow) {
+  max-width: 38rem;
+  color: #c4cbe0;
+  font-size: 1.1rem;
+}
+
+.lazarus-hero .eyebrow {
+  color: #ffbd75;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.lazarus-hero-art {
+  position: relative;
+  width: min(100%, 28rem);
+  aspect-ratio: 1;
+  justify-self: center;
+  border: 1px solid #465579;
+  border-radius: 50%;
+  background: radial-gradient(circle, #202d4b 0 16%, #131d34 17% 45%, #111827 46% 100%);
+  box-shadow: 0 0 5rem #4474d455, inset 0 0 2rem #92b3ff22;
+}
+
+.hero-orbit,
+.hero-signal {
+  position: absolute;
+  inset: 17%;
+  border: 1px solid #6278aa88;
+  border-radius: 50%;
+}
+
+.orbit-two { inset: 31%; border-style: dashed; }
+
+.hero-node {
+  position: absolute;
+  display: grid;
+  width: 4.3rem;
+  height: 4.3rem;
+  place-items: center;
+  color: #fff;
+  background: #1b2b49;
+  border: 1px solid #7592c9;
+  border-radius: 1rem;
+  box-shadow: 0 0 1.4rem #4884ff55;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.node-center { top: 40%; left: 40%; width: 5rem; height: 5rem; color: #ffd29c; border-color: #f08a24; background: #49301f; }
+.node-top { top: 7%; left: calc(50% - 2.15rem); }
+.node-left { top: calc(50% - 2.15rem); left: 4%; }
+.node-right { top: calc(50% - 2.15rem); right: 4%; }
+.node-bottom { bottom: 7%; left: calc(50% - 2.15rem); }
+
+.hero-signal { inset: 49% 17%; border: 0; border-top: 2px solid #48c5de; border-radius: 0; transform: rotate(0deg); }
+.signal-two { transform: rotate(60deg); }
+.signal-three { transform: rotate(-60deg); }
+
+@media (max-width: 760px) {
+  .lazarus-hero { grid-template-columns: 1fr; }
+  .lazarus-hero-art { width: min(78vw, 22rem); }
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Lazarus scenario topology</title>
+  <desc id="desc">Attacker C2 connects through the CSR router and Layer 2 FTD firewall to the Slate Windows client. Endpoint and network telemetry feeds Splunk Enterprise Security. Router NetFlow passes through Cisco Telemetry Broker to Secure Network Analytics. DNS from the client is shown toward Cisco Secure Access.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1d2b49"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#70d5e8"/></marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#ffad5c"/></marker>
+    <style>
+      .box{fill:#202d49;stroke:#7187b5;stroke-width:2;rx:16}
+      .service{fill:#18243a;stroke:#70a2ce;stroke-width:2;rx:14}
+      .splunk{fill:#382717;stroke:#ff9a38;stroke-width:2.5;rx:16}
+      .name{font:700 19px system-ui,sans-serif;fill:#f5f7ff}
+      .sub{font:14px system-ui,sans-serif;fill:#c3cde2}
+      .small{font:13px system-ui,sans-serif;fill:#aebbd4}
+      .flow{fill:none;stroke:#70d5e8;stroke-width:3;marker-end:url(#arrow)}
+      .data{fill:none;stroke:#86a7da;stroke-width:2.5;stroke-dasharray:8 7;marker-end:url(#arrow)}
+      .dns{fill:none;stroke:#ffad5c;stroke-width:2.5;stroke-dasharray:8 7;marker-end:url(#arrow-orange)}
+      .tag{font:700 12px system-ui,sans-serif;fill:#b9c5df;letter-spacing:1px}
+    </style>
+  </defs>
+  <rect width="1200" height="630" rx="24" fill="url(#bg)"/>
+  <text x="42" y="48" class="tag">TRAFFIC PATH</text>
+  <rect class="box" x="35" y="75" width="215" height="115"/>
+  <text class="name" x="57" y="112">Attacker / C2</text>
+  <text class="sub" x="57" y="140">108.62.141.25</text>
+  <text class="sub" x="57" y="164">108.62.141.0/24 · outside</text>
+  <rect class="box" x="325" y="75" width="190" height="115"/>
+  <text class="name" x="355" y="120">CSR</text>
+  <text class="sub" x="355" y="150">Catalyst 8K router</text>
+  <rect class="box" x="590" y="75" width="205" height="115"/>
+  <text class="name" x="620" y="120">Layer 2 FTD</text>
+  <text class="sub" x="620" y="150">Firewall</text>
+  <rect class="box" x="870" y="65" width="290" height="135"/>
+  <text class="name" x="895" y="103">Slate · Windows endpoint</text>
+  <text class="sub" x="895" y="132">slate-win10.traceableactions.com</text>
+  <text class="sub" x="895" y="158">192.168.249.113 · 192.168.249.0/24</text>
+  <path class="flow" d="M250 132H315"/><path class="flow" d="M515 132H580"/><path class="flow" d="M795 132H860"/>
+  <text class="small" x="258" y="116">C2 traffic</text>
+  <text class="tag" x="870" y="225">SLATE TELEMETRY</text>
+  <rect class="service" x="870" y="245" width="180" height="68"/>
+  <text class="name" x="895" y="286">Secure Endpoint</text>
+  <rect class="service" x="870" y="329" width="180" height="68"/>
+  <text class="name" x="930" y="370">EVM</text>
+  <rect class="service" x="870" y="413" width="180" height="68"/>
+  <text class="name" x="930" y="454">NVM</text>
+  <path class="data" d="M1015 200V235"/><path class="data" d="M870 279H825V510H790"/><path class="data" d="M870 363H840V540H790"/><path class="data" d="M870 447H825V565H790"/>
+  <rect class="service" x="35" y="310" width="245" height="82"/>
+  <text class="name" x="58" y="345">Cisco Telemetry Broker</text>
+  <text class="sub" x="58" y="372">NetFlow forwarding</text>
+  <rect class="service" x="325" y="310" width="245" height="82"/>
+  <text class="name" x="351" y="345">Secure Network Analytics</text>
+  <text class="sub" x="351" y="372">Network behavior analytics</text>
+  <path class="data" d="M420 190V255H158V300"/><path class="data" d="M280 351H315"/>
+  <rect class="splunk" x="440" y="495" width="340" height="94"/>
+  <text class="name" x="475" y="535">Splunk Enterprise Security</text>
+  <text class="sub" x="475" y="564">Findings · entities · investigation context</text>
+  <path class="data" d="M570 392V480"/><path class="data" d="M690 190V465H640V485"/>
+  <text class="small" x="40" y="430">Dashed lines represent telemetry/data paths.</text>
+  <rect class="service" x="870" y="510" width="275" height="78"/>
+  <text class="name" x="895" y="543">Cisco Secure Access</text>
+  <text class="sub" x="895" y="570">DNS security path · routing to validate</text>
+  <path class="dns" d="M1160 132H1180V550H1155"/>
+</svg>
