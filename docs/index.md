@@ -1,7 +1,7 @@
 <div class="lazarus-hero">
   <div class="lazarus-hero-copy">
     <p class="eyebrow">SPLUNK ENTERPRISE SECURITY · INSTANT DEMO</p>
-    <h1>Investigate the Lazarus scenario</h1>
+    <h1>Splunk Enterprise Instant Demo</h1>
     <p>Follow a multi-signal investigation across endpoint, network, DNS, and security operations data.</p>
     <a class="md-button md-button--primary" href="introduction/">Get started</a>
   </div>
@@ -43,7 +43,7 @@
 
     ---
 
-    Follow the scenario through the intermediate findings and investigation timeline.
+    Work through four tasks: identify the finding group, explore exposure, review response actions, and use the AI assistant.
 
     [:octicons-arrow-right-24: Open the walkthrough](lazarus-simulation/index.md)
 

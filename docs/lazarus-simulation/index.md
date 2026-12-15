@@ -1,18 +1,16 @@
-# Lazarus Simulation Scenario
+# Splunk Enterprise Instant Demo · Lazarus Scenario
 
-Follow these six steps to investigate the Lazarus simulation in Splunk Enterprise Security: introduce the queue, open the finding group, correlate intermediate findings, review exposure context, inspect the response plan, and use Splunk AI Assistance as a supporting analyst tool.
+Follow four tasks to explore the Lazarus instant demo in Splunk Enterprise Security. Start by identifying the finding group and reviewing its Intermediate findings, then explore Exposure Analytics, the response plan, and Splunk AI Assistant.
 
 !!! info "Use the live finding group as the source of truth"
     Some screenshots show **ES-00832** while the reference walkthrough uses **ES-00346**. They illustrate the same Splunk workflow and related lab activity, but are not the same investigation record. Use the current values and timestamps from the finding group you opened.
 
-## Steps
+## Demo tasks
 
-1. [Mission Control](steps/step-01-mission-control/index.md) — locate and open the investigation.
-2. [Finding Group Overview](steps/step-02-finding-group-overview/index.md) — understand the grouped entity, scope, and evidence.
-3. [Start the Investigation](steps/step-03-start-the-investigation/index.md) — trace the sequence through **Intermediate findings**.
-4. [Exposure Analytics](steps/step-04-exposure-analytics/index.md) — put host activity in broader entity context.
-5. [Response Actions](steps/step-05-response-actions/index.md) — review the Lazarus response plan and its guided tasks.
-6. [Splunk AI Assistance](steps/step-06-splunk-ai-assistance/index.md) — summarize evidence, then verify AI claims.
+1. [Task 1 · Identify the Finding Group](tasks/task-01-identify-the-finding-group/index.md) — use Mission Control, review the group overview, and follow the Intermediate findings timeline.
+2. [Task 2 · Exposure Analytics](tasks/task-02-exposure-analytics/index.md) — put host activity in broader entity context.
+3. [Task 3 · Response Actions](tasks/task-03-response-actions/index.md) — review the Lazarus response plan and its guided tasks.
+4. [Task 4 · Splunk AI Assistant — Analyst Saviour](tasks/task-04-splunk-ai-assistant/index.md) — organize evidence with AI and verify its claims.
 
 The investigation sequence to demonstrate is: locate **7zFM.dtrack.exe** activity, compare it with **Large ICMP traffic** and the suspicious process-spawn finding, then identify the Slack-related DNS/C2 indicator. Keep the ordering anchored to timestamps shown in **Intermediate findings**; do not infer the order from screenshot filenames.
 
