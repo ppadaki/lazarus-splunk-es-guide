@@ -9,21 +9,32 @@
   <a href="../step-06-splunk-ai-assistance/index.md">6 · AI assistance</a>
 </nav>
 
-Use Entity Analysis to broaden the view from one finding to the endpoint's recent detection activity and connected entities.
+Entity Analysis broadens the view from one finding to the endpoint's recent detection activity and relationships. Use it to add context, then return to **Intermediate findings** when you need to establish the event sequence.
 
-1. Open the Slate entity from the finding group.
-2. Review the entity overview and connected users/assets.
-3. Compare detection activity and first/last-seen fields.
-4. Use the MITRE ATT&CK heatmap as an activity view, then return to the investigation evidence for event ordering.
+**Step 4.1 — Open the Slate entity overview.** Follow the entity link from the investigation and review the entity type, score, connected users/assets, and selected time window.
 
 ![Entity Analysis overview for Slate](../../../assets/screenshots/step-04-exposure-analytics/01-entity-analysis.png)
 
+The overview places the Slate endpoint in its wider entity context. The score and connected-entity counts are snapshots; confirm the live time range and values before drawing conclusions.
+
+**Step 4.2 — Review findings associated with the entity.** Select the **Findings** view and scan the detections listed for the selected entity and time range.
+
 ![Entity Analysis findings view](../../../assets/screenshots/step-04-exposure-analytics/02-entity-analysis-findings.png)
+
+This view helps connect an entity to detections across the selected period. Use it to identify areas for follow-up, not as a replacement for opening each finding or reading its Intermediate findings evidence.
+
+**Step 4.3 — Compare detection activity.** Review the detection names, contribution, counts, and first/last-seen fields shown in the activity table.
 
 ![Detection activity and first/last seen context](../../../assets/screenshots/step-04-exposure-analytics/03-detection-activity.png)
 
+First-seen and last-seen values describe the displayed time window. They can help prioritize investigation, but they do not necessarily represent the first or last event in the full environment.
+
+**Step 4.4 — Use the MITRE ATT&CK heatmap as a summary.** Review the techniques and tactics represented in the heatmap, then return to the finding group for event-level evidence.
+
 ![MITRE ATT&CK heatmap for the entity](../../../assets/screenshots/step-04-exposure-analytics/04-mitre-heatmap.png)
 
-These captures show a broader seven-day entity view; their displayed dates and counts are not a substitute for the finding group's Intermediate findings timeline.
+The heatmap summarizes mapped detection activity across the selected period. It can orient the discussion around observed behavior categories; it does not prove that every mapped technique occurred in the same chain.
+
+These captures show a broader seven-day entity view. Their displayed dates and counts are not a substitute for the finding group's Intermediate findings timeline.
 
 [Next: Step 5 · Response Actions](../step-05-response-actions/index.md)

@@ -1,7 +1,14 @@
 :root {
-  --md-primary-fg-color: #171a2b;
-  --md-primary-fg-color--light: #252b43;
-  --md-accent-fg-color: #f08a24;
+  --md-primary-fg-color: #0b172c;
+  --md-primary-fg-color--light: #183052;
+  --md-primary-fg-color--dark: #071123;
+  --md-accent-fg-color: #00bdeb;
+}
+
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #3a7fff;
+  --md-accent-fg-color: #00bdeb;
 }
 
 .lazarus-hero {
@@ -14,8 +21,8 @@
   padding: clamp(1.5rem, 5vw, 4rem);
   overflow: hidden;
   color: #f7f8ff;
-  background: radial-gradient(circle at 72% 45%, #263b69 0, #12172b 45%, #0c101b 100%);
-  border: 1px solid #39425d;
+  background: radial-gradient(circle at 72% 45%, #183052 0, #0b172c 48%, #071123 100%);
+  border: 1px solid #24446c;
   border-radius: 1.1rem;
 }
 
@@ -34,7 +41,7 @@
 }
 
 .lazarus-hero .eyebrow {
-  color: #ffbd75;
+  color: #55dcf5;
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -45,17 +52,17 @@
   width: min(100%, 28rem);
   aspect-ratio: 1;
   justify-self: center;
-  border: 1px solid #465579;
+  border: 1px solid #2a5279;
   border-radius: 50%;
-  background: radial-gradient(circle, #202d4b 0 16%, #131d34 17% 45%, #111827 46% 100%);
-  box-shadow: 0 0 5rem #4474d455, inset 0 0 2rem #92b3ff22;
+  background: radial-gradient(circle, #12344e 0 16%, #102647 17% 45%, #0b172c 46% 100%);
+  box-shadow: 0 0 5rem #00bdeb33, inset 0 0 2rem #00bdeb22;
 }
 
 .hero-orbit,
 .hero-signal {
   position: absolute;
   inset: 17%;
-  border: 1px solid #6278aa88;
+  border: 1px solid #00bdeb66;
   border-radius: 50%;
 }
 
@@ -68,21 +75,21 @@
   height: 4.3rem;
   place-items: center;
   color: #fff;
-  background: #1b2b49;
-  border: 1px solid #7592c9;
+  background: #102647;
+  border: 1px solid #4c9aba;
   border-radius: 1rem;
-  box-shadow: 0 0 1.4rem #4884ff55;
+  box-shadow: 0 0 1.4rem #00bdeb44;
   font-size: 0.8rem;
   font-weight: 700;
 }
 
-.node-center { top: 40%; left: 40%; width: 5rem; height: 5rem; color: #ffd29c; border-color: #f08a24; background: #49301f; }
+.node-center { top: 40%; left: 40%; width: 5rem; height: 5rem; color: #7be5f6; border-color: #00bdeb; background: #10384c; }
 .node-top { top: 7%; left: calc(50% - 2.15rem); }
 .node-left { top: calc(50% - 2.15rem); left: 4%; }
 .node-right { top: calc(50% - 2.15rem); right: 4%; }
 .node-bottom { bottom: 7%; left: calc(50% - 2.15rem); }
 
-.hero-signal { inset: 49% 17%; border: 0; border-top: 2px solid #48c5de; border-radius: 0; transform: rotate(0deg); }
+.hero-signal { inset: 49% 17%; border: 0; border-top: 2px solid #00bdeb; border-radius: 0; transform: rotate(0deg); }
 .signal-two { transform: rotate(60deg); }
 .signal-three { transform: rotate(-60deg); }
 
