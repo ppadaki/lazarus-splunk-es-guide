@@ -9,7 +9,7 @@ Use the finding group’s **Intermediate findings** to trace the scenario sequen
 3. Review the suspicious process-spawn finding and connect it to the endpoint activity.
 4. Identify the Slack-related command-and-control indicator (`slack.com`) in the findings and explain what the evidence does and does not establish.
 
-Use the intermediate findings timeline and detail fields as the primary path for this walkthrough. The demonstration’s goal is to correlate these signals in context, not to treat any single alert as proof of compromise.
+Use the **Intermediate findings** timeline and its detail fields as the primary path for this walkthrough. If you need to narrow the list, use the filter inside the Intermediate findings table. Stay in that panel rather than switching to Events or Search. The demonstration’s goal is to correlate these signals in context, not to treat any single alert as proof of compromise.
 
 ## Investigation flow
 
