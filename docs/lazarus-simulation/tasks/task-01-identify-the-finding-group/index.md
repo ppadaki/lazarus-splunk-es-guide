@@ -8,31 +8,31 @@
   <a href="../task-05-splunk-ai-assistant/index.md">Task 5 · AI assistant</a>
 </nav>
 
-In this task, use Mission Control to identify and open the Slate finding group, then investigate its contributing activity. Keep the **Intermediate findings** panel as your primary evidence view for comparing event timestamps.
+In this task, use Mission Control to find the Slate machine and open its finding group. Mission Control’s Analyst Queue gives analysts one place to review and manage findings and investigations.
 
 ## Identify the group in Mission Control
 
-**Step 1.1 — Open the analyst queue.** Choose **Mission Control** in the Enterprise Security navigation. Set the time range and queue view to match the lab session.
+**Step 1.1 — Open Mission Control and the Analyst Queue.** Choose **Mission Control** in the Enterprise Security navigation. The Analyst Queue brings findings and investigations together for triage. Set the time range and queue view to match the lab session.
 
 ![Mission Control analyst queue with finding groups](../../../assets/screenshots/step-01-mission-control/01-analyst-queue.png)
 
-The queue lists findings and finding groups with fields such as title, entity, finding counts, urgency, status, and owner. Use the Slate endpoint name to locate the relevant group; counts and ordering can vary with the selected time range.
+The queue lists findings and finding groups with fields such as title, entity, finding counts, urgency, status, and owner.
 
-**Step 1.2 — Identify the Slate finding group.** Find the row associated with **slate-win10.traceableactions.com** and inspect its title and ID before opening it.
+**Step 1.2 — Find the Slate machine.** We are interested in the Slate machine, so search for finding group ID **ES-00832** in the **Search findings & investigations** field. Check that the result is the finding group for the Slate endpoint.
 
 ![Finding group row selected in the queue](../../../assets/screenshots/step-01-mission-control/02-finding-group-row.png)
 
-This selected row is an example of a grouped investigation for Slate. Check the ID in your own session: the captures here include **ES-00832**, while the Navattic reference investigation is **ES-00346**. These are different records, so verify the live record's metadata and evidence.
+The matching row shows the finding group ID and its entity. Confirm the displayed ID is **ES-00832** before opening the group.
 
-**Step 1.3 — Open the investigation record.** Use the row's action or side panel to select **View investigation**.
+**Step 1.3 — Review the finding group panel.** Click the finding group name. An analytics panel opens on the right with details about the group. Review the owner, status, urgency, and disposition. You can assign the group to an analyst or assign it to yourself, and update the triage fields as appropriate for the lab. When ready, click **View investigation** to open the full record and see more details.
 
 ![Finding group side panel with the View investigation action](../../../assets/screenshots/step-01-mission-control/03-open-investigation.png)
 
-This opens the investigation view, where you can review the group's overview, findings, and Intermediate findings.
+The full investigation view provides the group overview and supporting findings for the next task.
 
 ## Review the finding group overview
 
-**Step 1.4 — Confirm the group context.** Open **Overview** and note the entity, finding-group title, urgency, status, owner, and finding counts. Expand **Intermediate findings** to reveal the associated timeline and supporting entries.
+**Step 1.4 — Confirm the group context.** Open **Overview** and note the entity, finding-group title, urgency, status, owner, and finding counts. You will review the Intermediate findings timeline in Task 2.
 
 ![Finding group overview for the Slate endpoint](../../../assets/screenshots/step-02-finding-group/01-finding-group-overview.png)
 
@@ -40,7 +40,7 @@ The overview summarizes the scope of correlated activity. The counts help explai
 
 **Presenter cue:** explain that a finding group correlates multiple signals around an entity. Use it as an investigation starting point, then validate the underlying evidence.
 
-!!! warning "Verify the record before presenting"
-    The captures include **ES-00832**, while the Navattic reference investigation is **ES-00346**. These are different records. Confirm the live record's ID, owner, and details before proceeding.
+!!! tip "Confirm the record"
+    Check the finding group ID, owner, and details in the live session before proceeding.
 
 [Next: Task 2 · Start the Investigation](../task-02-start-the-investigation/index.md)

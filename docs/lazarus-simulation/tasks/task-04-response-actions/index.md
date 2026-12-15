@@ -20,6 +20,6 @@ The selector shows which plan is attached to the open record. If the option is a
 
 ![Lazarus response plan with guided tasks](../../../assets/screenshots/step-05-response-actions/02-response-plan-tasks.png)
 
-The task list organizes work across response phases. These captures are from **ES-00832** and demonstrate the interface; they do not establish that the same plan or tasks are assigned to **ES-00346**. Confirm the live task list. Do not mark tasks complete or launch an action unless the lab owner has asked you to do so.
+The task list organizes work across response phases. These captures demonstrate the interface. Confirm the plan and task list in the live finding group. Do not mark tasks complete or launch an action unless the lab owner has asked you to do so.
 
 [Next: Task 5 · Splunk AI Assistant](../task-05-splunk-ai-assistant/index.md)

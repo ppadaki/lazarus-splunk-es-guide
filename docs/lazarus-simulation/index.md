@@ -3,7 +3,7 @@
 Follow five tasks to explore the Lazarus instant demo in Splunk Enterprise Security. Identify the finding group, trace its Intermediate findings, review Exposure Analytics and response actions, then use Splunk AI Assistant as an analyst aid.
 
 !!! info "Use the live finding group as the source of truth"
-    Some screenshots show **ES-00832** while the reference walkthrough uses **ES-00346**. They illustrate the same Splunk workflow and related lab activity, but are not the same investigation record. Use the current values and timestamps from the finding group you opened.
+    Screenshots show example records from the lab. Confirm the record, values, and timestamps in the finding group you open.
 
 ## Demo tasks
 

@@ -17,7 +17,7 @@ Splunk AI Assistant can help organize investigation context into a summary, risk
 Compare each named object, detection, and timestamp with the live record. Validate the timeline against Intermediate findings and correct any field, scope, or date mismatch before using the summary in a customer-facing discussion.
 
 !!! warning "Verify AI output before using it"
-    This example is from **ES-00832**, not the Navattic reference investigation **ES-00346**. The captured response includes an IP recommendation that does not match the scenario's stated attacker address. Do not copy an AI recommendation into a firewall or other response action without checking it against live evidence and the lab owner's instructions.
+    This example is from **ES-00832**. The captured response includes an IP recommendation that does not match the scenario's stated attacker address. Do not copy an AI recommendation into a firewall or other response action without checking it against live evidence and the lab owner's instructions.
 
 ## Demo wrap-up
 

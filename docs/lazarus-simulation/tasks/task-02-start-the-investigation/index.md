@@ -63,7 +63,7 @@ A DNS reference to **slack.com** is an observed domain indicator. It does not, o
 No manual search entry is required. Treat this as optional supporting detail and return to Intermediate findings for the live record's timestamps and event sequence.
 
 !!! warning "Use the live group's timeline"
-    These captures include **ES-00832**; the Navattic reference investigation is **ES-00346**. They are different records. Use the open finding group's Intermediate findings for its event order, timestamps, and evidence.
+    These captures show example records. Use the open finding group's Intermediate findings for its event order, timestamps, and evidence.
 
 !!! tip "Evidence language"
     Describe the observed executable activity, large ICMP traffic, process creation, and Slack-related DNS/network event. State the order supported by the timestamps, and separate that observation from any interpretation of intent.
