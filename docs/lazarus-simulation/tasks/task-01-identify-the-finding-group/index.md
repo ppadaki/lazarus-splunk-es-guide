@@ -18,7 +18,7 @@ In this task, use Mission Control to find the Slate machine and open its finding
 
 The queue lists findings and finding groups with fields such as title, entity, finding counts, urgency, status, and owner.
 
-**Step 1.2 — Find the Slate machine.** We are interested in the Slate machine, so search for finding group ID **ES-00832** in the **Search findings & investigations** field. Check that the result is the finding group for the Slate endpoint.
+**Step 1.2 — Filter for the Slate finding group.** We are interested in the Slate machine, so use the queue filters: select **View filters**, choose the **ID** filter, and enter **ES-00832**. Check that the result is the finding group for the Slate endpoint.
 
 ![Finding group row selected in the queue](../../../assets/screenshots/step-01-mission-control/02-finding-group-row.png)
 
