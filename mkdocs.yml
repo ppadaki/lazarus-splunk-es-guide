@@ -73,8 +73,9 @@ nav:
   - Splunk Enterprise Instant Demo:
       - Demo overview: lazarus-simulation/index.md
       - Task 1 · Identify the Finding Group: lazarus-simulation/tasks/task-01-identify-the-finding-group/index.md
-      - Task 2 · Exposure Analytics: lazarus-simulation/tasks/task-02-exposure-analytics/index.md
-      - Task 3 · Response Actions: lazarus-simulation/tasks/task-03-response-actions/index.md
-      - Task 4 · Splunk AI Assistant — Analyst Saviour: lazarus-simulation/tasks/task-04-splunk-ai-assistant/index.md
+      - Task 2 · Start the Investigation: lazarus-simulation/tasks/task-02-start-the-investigation/index.md
+      - Task 3 · Exposure Analytics: lazarus-simulation/tasks/task-03-exposure-analytics/index.md
+      - Task 4 · Response Actions: lazarus-simulation/tasks/task-04-response-actions/index.md
+      - Task 5 · Splunk AI Assistant — Analyst Saviour: lazarus-simulation/tasks/task-05-splunk-ai-assistant/index.md
 
 dev_addr: 127.0.0.1:8000

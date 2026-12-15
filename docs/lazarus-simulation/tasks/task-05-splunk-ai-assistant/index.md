@@ -1,15 +1,16 @@
-# Task 4 · Splunk AI Assistant — Analyst Saviour
+# Task 5 · Splunk AI Assistant — Analyst Saviour
 
 <nav class="scenario-tabs" aria-label="Splunk Enterprise Instant Demo tasks">
   <a href="../task-01-identify-the-finding-group/index.md">Task 1 · Identify the group</a>
-  <a href="../task-02-exposure-analytics/index.md">Task 2 · Exposure analytics</a>
-  <a href="../task-03-response-actions/index.md">Task 3 · Response actions</a>
-  <a class="active" href="../task-04-splunk-ai-assistant/index.md">Task 4 · AI assistant</a>
+  <a href="../task-02-start-the-investigation/index.md">Task 2 · Investigation</a>
+  <a href="../task-03-exposure-analytics/index.md">Task 3 · Exposure analytics</a>
+  <a href="../task-04-response-actions/index.md">Task 4 · Response actions</a>
+  <a class="active" href="../task-05-splunk-ai-assistant/index.md">Task 5 · AI assistant</a>
 </nav>
 
 Splunk AI Assistant can help organize investigation context into a summary, risk objects, threat objects, contributing events, and a candidate timeline. In this demo, present it as an **analyst aid**: it can save time structuring information, while the analyst verifies the evidence.
 
-**Step 4.1 — Ask for an evidence-linked summary.** In the assistant panel, ask it to summarize the open finding group and include its risk objects, threat objects, Intermediate findings, and event timeline.
+**Step 5.1 — Ask for an evidence-linked summary.** In the assistant panel, ask it to summarize the open finding group and include its risk objects, threat objects, Intermediate findings, and event timeline.
 
 ![Example AI-assisted summary for a finding group](../../../assets/screenshots/step-06-ai-assistance/01-ai-assistant-summary.png)
 
