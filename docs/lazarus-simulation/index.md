@@ -1,50 +1,19 @@
 # Lazarus Simulation Scenario
 
-## Objective
+Follow these six steps to investigate the Lazarus simulation in Splunk Enterprise Security: introduce the queue, open the finding group, correlate intermediate findings, review exposure context, inspect the response plan, and use Splunk AI Assistance as a supporting analyst tool.
 
-Use the finding group’s **Intermediate findings** to trace the scenario sequence on Slate:
+!!! info "Use the live finding group as the source of truth"
+    Some screenshots show **ES-00832** while the reference walkthrough uses **ES-00346**. They illustrate the same Splunk workflow and related lab activity, but are not the same investigation record. Use the current values and timestamps from the finding group you opened.
 
-1. Locate the suspicious DTrack executable activity (`7zFM.dtrack.exe`; confirm the exact spelling in the finding details).
-2. Follow the large ICMP traffic finding and note its source and destination.
-3. Review the suspicious process-spawn finding and connect it to the endpoint activity.
-4. Identify the Slack-related command-and-control indicator (`slack.com`) in the findings and explain what the evidence does and does not establish.
+## Steps
 
-Use the **Intermediate findings** timeline and its detail fields as the primary path for this walkthrough. If you need to narrow the list, use the filter inside the Intermediate findings table. Stay in that panel rather than switching to Events or Search. The demonstration’s goal is to correlate these signals in context, not to treat any single alert as proof of compromise.
+1. [Mission Control](steps/step-01-mission-control/index.md) — locate and open the investigation.
+2. [Finding Group Overview](steps/step-02-finding-group-overview/index.md) — understand the grouped entity, scope, and evidence.
+3. [Start the Investigation](steps/step-03-start-the-investigation/index.md) — trace the sequence through **Intermediate findings**.
+4. [Exposure Analytics](steps/step-04-exposure-analytics/index.md) — put host activity in broader entity context.
+5. [Response Actions](steps/step-05-response-actions/index.md) — review the Lazarus response plan and its guided tasks.
+6. [Splunk AI Assistance](steps/step-06-splunk-ai-assistance/index.md) — summarize evidence, then verify AI claims.
 
-## Investigation flow
+The investigation sequence to demonstrate is: locate **7zFM.dtrack.exe** activity, compare it with **Large ICMP traffic** and the suspicious process-spawn finding, then identify the Slack-related DNS/C2 indicator. Keep the ordering anchored to timestamps shown in **Intermediate findings**; do not infer the order from screenshot filenames.
 
-### 1. Start with the endpoint finding group
-
-Open the finding group for `slate-win10.traceableactions.com` and review its included findings and intermediate findings count. Confirm the entity and time range shown by the current lab session.
-
-### 2. Find the executable activity
-
-In **Intermediate findings**, locate the entry that references `7zFM.dtrack.exe`. Record its timestamp, detection name, threat object, and any related parent or child process shown in the finding details.
-
-### 3. Follow the network signal
-
-Locate the **Large ICMP traffic** finding. Compare its time and endpoints with the executable and process findings. The lab evidence has referenced traffic from `192.168.249.113` to `108.62.141.25`; verify those values in the current finding before presenting them.
-
-### 4. Connect the spawned process
-
-Review the suspicious process-spawn finding and note the parent process, child process, and command line displayed in the intermediate finding. Explain how it fits the sequence while distinguishing observed telemetry from inferred intent.
-
-### 5. Surface the Slack C2 indicator
-
-Review the DNS or network intermediate finding that references `slack.com`. Describe it as a suspicious service/domain indicator in the lab context; a domain match alone does not prove that Slack was used as a command-and-control channel.
-
-## Presenter notes
-
-- Keep the sequence anchored to the intermediate finding timestamps. The lab’s date range and displayed times can vary by finding group.
-- Use the threat object, detection, description, and entity fields to explain each pivot.
-- Do not infer that one event caused another unless the finding details establish the relationship.
-- Treat the exercise as a controlled simulation and do not run or retrieve the named binaries.
-
-## Evidence worksheet
-
-| Step | What to capture from the intermediate finding | Value |
-| --- | --- | --- |
-| Executable | Timestamp, detection, executable/threat object | Add during demo |
-| Large ICMP | Timestamp, source, destination, finding description | Add during demo |
-| Process spawn | Timestamp, parent, child, command line | Add during demo |
-| Slack indicator | Timestamp, query/domain, source endpoint | Add during demo |
+**Scenario entities:** Slate endpoint **192.168.249.113**; attacker/C2 **108.62.141.25**. See [Topology](../topology.md) for the network layout.

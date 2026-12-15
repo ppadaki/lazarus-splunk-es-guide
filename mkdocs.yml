@@ -1,6 +1,7 @@
 site_name: Lazarus Splunk Enterprise Security Guide
 site_description: An instant demo walkthrough for Splunk Enterprise Security using the Lazarus scenario.
 site_author: Cisco
+site_url: https://ppadaki.github.io/lazarus-splunk-es-guide/
 copyright: Copyright © 2026 Cisco
 
 theme:
@@ -69,6 +70,13 @@ nav:
   - Home: index.md
   - Introduction: introduction.md
   - Topology: topology.md
-  - Lazarus Simulation Scenario: lazarus-simulation/index.md
+  - Lazarus Simulation Scenario:
+      - Scenario overview: lazarus-simulation/index.md
+      - Step 1 · Mission Control: lazarus-simulation/steps/step-01-mission-control/index.md
+      - Step 2 · Finding Group Overview: lazarus-simulation/steps/step-02-finding-group-overview/index.md
+      - Step 3 · Start the Investigation: lazarus-simulation/steps/step-03-start-the-investigation/index.md
+      - Step 4 · Exposure Analytics: lazarus-simulation/steps/step-04-exposure-analytics/index.md
+      - Step 5 · Response Actions: lazarus-simulation/steps/step-05-response-actions/index.md
+      - Step 6 · Splunk AI Assistance: lazarus-simulation/steps/step-06-splunk-ai-assistance/index.md
 
 dev_addr: 127.0.0.1:8000

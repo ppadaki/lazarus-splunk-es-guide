@@ -11,4 +11,4 @@ Source: [About This Environment — Cisco XDR dCloud Instant Demo](https://d3cad
 !!! note "Lab-specific details"
     The topology is a conceptual view of the scenario’s data and traffic relationships. Validate product availability and actual traffic paths against the running lab before using it as a deployment design.
 
-[:octicons-arrow-right-24: Continue to the Lazarus simulation](lazarus-simulation/)
+[:octicons-arrow-right-24: Continue to the Lazarus simulation](lazarus-simulation/index.md)

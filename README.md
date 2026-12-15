@@ -11,8 +11,10 @@ python -m pip install -r requirements.txt
 mkdocs serve
 ```
 
-## Publish
+## Repository and publishing
 
-The planned source repository is `adisanka-cisco/lazarus-splunk-es-guide`. The intended source visibility is private, with a public GitHub Pages site, subject to the organization’s Pages policy and plan.
+Source repository: [ppadaki/lazarus-splunk-es-guide](https://github.com/ppadaki/lazarus-splunk-es-guide).
 
-Before publishing, curate the supplied screenshots for personal information and lab-only data, then configure GitHub Pages and its deployment workflow.
+The repository is private. GitHub rejected Pages setup because the current plan does not support Pages for this private repository. To publish the public guide, the repository owner will need a plan that supports Pages for a private source repository or choose to make the repository public.
+
+Screenshots are grouped in `docs/assets/screenshots/` by the guide step where they appear.

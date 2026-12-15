@@ -86,7 +86,39 @@
 .signal-two { transform: rotate(60deg); }
 .signal-three { transform: rotate(-60deg); }
 
+.scenario-tabs {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0 0 1.6rem;
+  padding: 0.45rem;
+  overflow-x: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.7rem;
+  background: var(--md-default-bg-color);
+  scrollbar-width: thin;
+}
+
+.scenario-tabs a {
+  flex: 0 0 auto;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.45rem;
+  color: var(--md-default-fg-color);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.scenario-tabs a:hover {
+  background: var(--md-default-fg-color--lightest);
+}
+
+.scenario-tabs a.active {
+  color: #fff;
+  background: var(--md-primary-fg-color);
+}
+
 @media (max-width: 760px) {
   .lazarus-hero { grid-template-columns: 1fr; }
   .lazarus-hero-art { width: min(78vw, 22rem); }
+  .scenario-tabs { margin-right: -0.4rem; }
 }

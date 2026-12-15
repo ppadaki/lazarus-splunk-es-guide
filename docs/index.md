@@ -29,7 +29,7 @@
 
     Understand how Enterprise Security brings investigation context together.
 
-    [:octicons-arrow-right-24: Read the introduction](introduction/)
+    [:octicons-arrow-right-24: Read the introduction](introduction.md)
 
 -   :material-lan:{ .lg .middle } **Topology**
 
@@ -37,7 +37,7 @@
 
     See how the attacker, Slate endpoint, firewall, router, and security tools relate.
 
-    [:octicons-arrow-right-24: View the topology](topology/)
+    [:octicons-arrow-right-24: View the topology](topology.md)
 
 -   :material-shield-search:{ .lg .middle } **Lazarus simulation**
 
@@ -45,7 +45,7 @@
 
     Follow the scenario through the intermediate findings and investigation timeline.
 
-    [:octicons-arrow-right-24: Open the walkthrough](lazarus-simulation/)
+    [:octicons-arrow-right-24: Open the walkthrough](lazarus-simulation/index.md)
 
 </div>
 
