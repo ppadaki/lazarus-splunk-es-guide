@@ -14,29 +14,34 @@ In this task, use Mission Control to find the Slate machine and open its finding
 
 **Step 1 — Mission Control and Analyst Queue.**
 
-**Analyst queue** in **Mission Control** automatically loads when we select the Enterprise Security navigation. The Analyst Queue gives analysts one place to review and manage findings and investigations. Set the time range and queue view to match the lab session.
+**Analyst queue** in **Mission Control** automatically loads when we select the Enterprise Security navigation. The Analyst Queue gives analysts one place to review and manage findings and investigations. Set the time range and queue view to match the lab session.The queue lists findings and finding groups with fields such as title, entity, finding counts, urgency, status, and owner.
 
 ![Mission Control analyst queue with finding groups](../../../assets/screenshots/step-01-mission-control/01-analyst-queue.png)
 
-The queue lists findings and finding groups with fields such as title, entity, finding counts, urgency, status, and owner.
 
-**Step 2 — Find the affected asset.** We are interested in the Slate machine. Select **+ Filters**, choose the **ID** filter, enter **ES-00832**, and click **Apply**. Confirm the result is the finding group for the Slate endpoint.
+**Step 2 — Find the affected asset.** 
+
+We are interested in the Slate machine. Select **+ Filters**, choose the **ID** filter, enter **ES-00832**, and click **Apply**. Confirm the result is the finding group for the Slate endpoint.
 
 ![Finding group row selected in the queue](../../../assets/screenshots/step-01-mission-control/02-finding-group-row.png)
 
 The matching row shows the finding group ID and its entity. Confirm the ID is **ES-00832** before opening the group.
 
-**Step 3 — Review the finding group.** Click the finding group name. An analytics panel opens on the right with details about the group. Review the owner, status, urgency, and disposition. You can assign the group to an analyst or assign it to yourself. Review the finding metadata, including its MITRE ATT&CK details. When ready, click **View investigation** to open the full record.
+**Step 3 — Review the finding group.** 
+
+Click the name of finding group. An analytics panel opens on the right with details about the group. Review the owner, status, urgency, and disposition. We can assign the group to an analyst or assign it to ourself. Review the finding metadata, including its MITRE ATT&CK details. When ready, click **View investigation** to open the full record.
 
 ![Finding group side panel with the View investigation action](../../../assets/screenshots/step-01-mission-control/03-open-investigation.png)
 
 The full investigation view provides the group overview and supporting findings for the next task.
 
-**Step 4 — Review the MITRE ATT&CK map.** In **Overview**, scroll to the MITRE ATT&CK map. It groups detection activity by tactic and highlights techniques associated with detections for the entity. Use it as a summary of mapped activity, then inspect the underlying findings for evidence.
+**Step 4 — Review the MITRE ATT&CK map.** 
+
+In **Overview**, scroll to the MITRE ATT&CK map. It groups detection activity by tactic and highlights techniques associated with detections for the entity. Use it as a summary of mapped activity, then inspect the underlying findings for evidence.In this capture, the map shows **16 detections** overall. It also warns that results may be incomplete because the search hit its time limit. Check the time-range controls and treat the map as a high-level summary.
 
 ![Finding group overview and MITRE ATT&CK map for the Slate endpoint](../../../assets/screenshots/step-02-finding-group/01-finding-group-overview.png)
 
-In this capture, the map shows **16 detections** overall and **0 detections in the selected time range**. It also warns that results may be incomplete because the search hit its time limit. Check the time-range controls and treat the map as a high-level summary; it does not by itself prove that each mapped technique was successfully performed.
+
 
 !!! tip "Confirm the record"
     Finding group details may vary by lab session. Check the ID and current details in the live queue.
