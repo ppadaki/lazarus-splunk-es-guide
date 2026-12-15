@@ -8,19 +8,23 @@
   <a href="../task-05-splunk-ai-assistant/index.md">Task 5 · AI assistant</a>
 </nav>
 
-Continue from the finding group opened in Task 1. Follow the Intermediate findings timeline to compare when the DTrack executable, large ICMP traffic, suspicious process-spawn, and Slack-related DNS/network indicators appear.
+Continue from the finding group opened in Task 1. Follow the Intermediate findings timeline to compare when the executable, network traffic, suspicious process-spawn, and process related DNS/network indicators appear.
 
 ## Follow the Intermediate findings timeline
 
-Use **Intermediate findings** as the primary evidence view. Follow the chronology displayed in the live group and open relevant rows to compare timestamps, detection names, entities, threat objects, and descriptions.
+Use **Intermediate findings** as the primary evidence view. Lets start our investigations by review intermediate findings and open relevant searches, rows to compare timestamps, detection names, entities, threat objects, and descriptions.
 
-**Step 2.1 — Scan the timeline for the four scenario signals.** Locate the DTrack executable, large ICMP traffic, suspicious process-spawn, and Slack-related DNS/network entries. Record each timestamp from the current finding group before describing their order.
+**Step 5: Intermediate findings timeline.** 
+
+This is the Intermediate findings timeline for the investigation. Each yellow item represents a contributing finding, positioned by when it was observed. We can see several kinds of activity here, including a suspicious DNS query for slack.com, coldpotato.exe, a whoami.exe process spawn, and command-line activity. The timeline helps us compare when these signals occurred. We can scroll timeline to right to see the entire timeline. We will comeback to **Threat Topology** later point.
 
 ![Intermediate findings timeline and evidence table](../../../assets/screenshots/step-03-investigation/01-intermediate-findings.png)
 
-The screenshot demonstrates where the intermediate findings and event context are displayed. Use the live panel—not screenshot filenames or a different record—to determine dates and ordering.
 
-**Step 2.2 — Inspect the DTrack executable activity.** Locate **7zFM.dtrack.exe** in Intermediate findings and open its entry to review its displayed time and details.
+
+**Step 6: Inspect the DTrack executable activity.** 
+
+Scroll down to locate **7zFM.dtrack.exe** in Intermediate findings and open its entry to review its displayed time and details.
 
 ![DTrack executable activity finding detail](../../../assets/screenshots/step-03-investigation/03-dtrack-finding-detail.png)
 
