@@ -47,7 +47,9 @@ The drilldown shows multiple ICMP events in the selected time range between Slat
 
 The Search view is a supporting detail.
 
-**Step 2.6 — Inspect the suspicious process-spawn entry.** Locate the process-spawn event in Intermediate findings, then note its timestamp and the parent and child process fields.
+**Step 8 — Inspect the suspicious process-spawn entry.** 
+
+Locate the process-spawn event in Intermediate findings, then note its timestamp and the parent and child process fields.
 
 ![Suspicious process-spawn finding detail](../../../assets/screenshots/step-03-investigation/06-process-spawn-detail.png)
 
