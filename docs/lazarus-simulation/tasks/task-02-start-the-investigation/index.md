@@ -24,28 +24,28 @@ This is the Intermediate findings timeline for the investigation. Each yellow it
 
 **Step 6: Inspect the DTrack executable activity.** 
 
-Scroll down to locate **7zFM.dtrack.exe** in Intermediate findings and expand the finding to inspect the executable activity behind the timeline entry. The event is associated with the Slate asset and identifies 7zFM.dtrack.exe in the Downloads folder. The detection, Windows Executable in Loaded Modules, flags an executable loaded as a module. Its ATT&CK tags provide context for the type of behavior detected. This is an interesting lead. Note the event timestamps shows at Oct 28, 2026, 13:25
+Scroll down to locate **7zFM.dtrack.exe** in Intermediate findings and expand the finding to inspect the executable activity behind the timeline entry. The event is associated with the Slate asset and identifies 7zFM.dtrack.exe in the Downloads folder. The detection, Windows Executable in Loaded Modules, flags an executable loaded as a module. Its ATT&CK tags provide context for the type of behavior detected. This is an interesting lead. Note the event timestamps shows at Oct 28, 2026, 13:25. Click on **"View Contributing Events"**, It opens the search tab. Modify the date to 28th Oct as we are interested in the same day. Results are populated now. Scroll right to see the events. We get to know these are sysmon events
+
 
 ![DTrack executable activity finding detail](../../../assets/screenshots/step-03-investigation/03-dtrack-finding-detail.png)
 
 The detail capture illustrates executable/module activity associated with the DTrack filename.
 
-Click on **"View Contributing Events"**, It opens the search tab. Modify the date to 28th Oct as we are interested in the same day. Results are populated now. Scroll right to see the events. We get to know these are sysmon events
 
 ![Search view automatically opened from the DTrack drilldown](../../../assets/screenshots/step-03-investigation/02-automatic-dtrack-drilldown.png)
 
 
-**Step 2.4 — Inspect the large ICMP traffic entry.** Find **Large ICMP traffic** in Intermediate findings and compare its timestamp with the DTrack activity.
+**Step 7 — Inspect the large ICMP traffic entry.** 
+
+Scroll down & find **Large ICMP traffic** in Intermediate findings. This finding shows large ICMP traffic from the Slate endpoint, 192.168.249.113, to the external address 108.62.141.25. The detection flagged traffic above its 1,000-byte threshold and maps the behavior to the ATT&CK command-and-control tactic. From here, we can open the contributing events or the detection results to inspect the underlying network records.
 
 ![Large ICMP traffic finding detail](../../../assets/screenshots/step-03-investigation/04-large-icmp-finding-detail.png)
 
-The finding detail provides network context for the large-ICMP signal. Compare the source, destination, and time shown with the intermediate event. Temporal proximity alone does not prove a causal link.
-
-**Step 2.5 — View the automatic ICMP drilldown (optional).** Open the row's drilldown only if you want to show the automatically populated supporting view.
+The drilldown shows multiple ICMP events in the selected time range between Slate and 108.62.141.25 & one is to 208.67.222.222. The byte counts help us compare the observed traffic and understand why the detection fired. We should use the event details and surrounding evidence to assess the activity
 
 ![Search view automatically opened from the Large ICMP drilldown](../../../assets/screenshots/step-03-investigation/05-automatic-icmp-drilldown.png)
 
-The Search view is a supporting detail. Its query and returned rows are tied to the captured record; use Intermediate findings to establish when the event occurred.
+The Search view is a supporting detail.
 
 **Step 2.6 — Inspect the suspicious process-spawn entry.** Locate the process-spawn event in Intermediate findings, then note its timestamp and the parent and child process fields.
 
