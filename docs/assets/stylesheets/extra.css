@@ -47,51 +47,15 @@
   letter-spacing: 0.12em;
 }
 
-.lazarus-hero-art {
-  position: relative;
-  width: min(100%, 28rem);
-  aspect-ratio: 1;
-  justify-self: center;
+.lazarus-hero-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
   border: 1px solid #2a5279;
-  border-radius: 50%;
-  background: radial-gradient(circle, #12344e 0 16%, #102647 17% 45%, #0b172c 46% 100%);
-  box-shadow: 0 0 5rem #00bdeb33, inset 0 0 2rem #00bdeb22;
+  border-radius: 0.85rem;
+  box-shadow: 0 1.25rem 3rem #0006, 0 0 2.5rem #00bdeb22;
 }
-
-.hero-orbit,
-.hero-signal {
-  position: absolute;
-  inset: 17%;
-  border: 1px solid #00bdeb66;
-  border-radius: 50%;
-}
-
-.orbit-two { inset: 31%; border-style: dashed; }
-
-.hero-node {
-  position: absolute;
-  display: grid;
-  width: 4.3rem;
-  height: 4.3rem;
-  place-items: center;
-  color: #fff;
-  background: #102647;
-  border: 1px solid #4c9aba;
-  border-radius: 1rem;
-  box-shadow: 0 0 1.4rem #00bdeb44;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.node-center { top: 40%; left: 40%; width: 5rem; height: 5rem; color: #7be5f6; border-color: #00bdeb; background: #10384c; }
-.node-top { top: 7%; left: calc(50% - 2.15rem); }
-.node-left { top: calc(50% - 2.15rem); left: 4%; }
-.node-right { top: calc(50% - 2.15rem); right: 4%; }
-.node-bottom { bottom: 7%; left: calc(50% - 2.15rem); }
-
-.hero-signal { inset: 49% 17%; border: 0; border-top: 2px solid #00bdeb; border-radius: 0; transform: rotate(0deg); }
-.signal-two { transform: rotate(60deg); }
-.signal-three { transform: rotate(-60deg); }
 
 .scenario-tabs {
   display: flex;
@@ -126,6 +90,6 @@
 
 @media (max-width: 760px) {
   .lazarus-hero { grid-template-columns: 1fr; }
-  .lazarus-hero-art { width: min(78vw, 22rem); }
+  .lazarus-hero-image { max-height: 15rem; }
   .scenario-tabs { margin-right: -0.4rem; }
 }
