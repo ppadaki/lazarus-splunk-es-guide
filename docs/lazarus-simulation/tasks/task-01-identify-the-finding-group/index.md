@@ -13,6 +13,7 @@ In this task, use Mission Control to find the Slate machine and open its finding
 ## Identify the group in Mission Control
 
 **Step 1 — Mission Control and Analyst Queue.**
+
 **Analyst queue** in **Mission Control** automatically loads when we select the Enterprise Security navigation. The Analyst Queue gives analysts one place to review and manage findings and investigations. Set the time range and queue view to match the lab session.
 
 ![Mission Control analyst queue with finding groups](../../../assets/screenshots/step-01-mission-control/01-analyst-queue.png)
