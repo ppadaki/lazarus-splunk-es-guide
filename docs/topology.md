@@ -1,14 +1,18 @@
 # Topology
 
-This simplified redraw uses the dCloud lab topology as its reference and highlights Kali 1 and Kali 2, the FTD-72 firewall, the Slate Windows endpoint, and Splunk Enterprise Security. On Slate, the Cisco Secure Client (CSC) app runs the EVM and NVM services. Solid arrows show the scenario traffic path; dashed arrows show network and endpoint telemetry.
+This is the topology shown in the dCloud guide, with the systems used in this walkthrough highlighted. The highlighted assets are Kali 1 and Kali 2, the Slate endpoint, FTD-72, and the Splunk host.
 
-![Lazarus dCloud topology highlighting the Kali 1 and Kali 2 attacker hosts, FTD-72 firewall, Slate endpoint with EVM and NVM services in Cisco Secure Client, and Splunk Enterprise Security](assets/lazarus-topology.svg)
+<div class="topology-reference" role="group" aria-label="dCloud lab topology with Kali, Slate, FTD-72, and Splunk highlighted">
+  <img src="assets/dcloud-topology-reference.png" alt="The dCloud lab topology. Highlighted systems: Kali 1 and Kali 2 in L2-VLAN-1, Slate in L2-VLAN-9, FTD-72, and ubuntu-splunk. The original topology and connections are preserved." />
+  <span class="topology-mark topology-kali-one" aria-hidden="true"></span>
+  <span class="topology-mark topology-kali-two" aria-hidden="true"></span>
+  <span class="topology-mark topology-slate" aria-hidden="true"></span>
+  <span class="topology-mark topology-ftd" aria-hidden="true"></span>
+  <span class="topology-mark topology-splunk" aria-hidden="true"></span>
+</div>
 
-In the dCloud reference, the Kali hosts and Slate endpoint are in separate lab segments. The diagram focuses on those systems and the FTD and Splunk components relevant to this walkthrough. NetFlow is shown flowing through Cisco Telemetry Broker to Secure Network Analytics.
+**Highlighted assets:** Kali 1 and Kali 2 are in the attacker segment; Slate is in L2-VLAN-9; FTD-72 and ubuntu-splunk are shown in their original dCloud positions. The Cisco Secure Client (CSC) app on Slate runs EVM and NVM. Source: [dCloud guide](https://d3cadmhpqakny6.cloudfront.net/about-this-demo/).
 
-Source: [About This Environment — Cisco XDR dCloud Instant Demo](https://d3cadmhpqakny6.cloudfront.net/about-this-demo/).
-
-!!! note "Lab-specific details"
-    This is a conceptual view of the lab traffic and telemetry relationships. Validate the live environment before using it as a deployment design.
+The screenshot preserves the dCloud topology layout and links. It is an environment overview, so use the live lab to confirm current service state and connectivity.
 
 [:octicons-arrow-right-24: Continue to the Lazarus simulation](lazarus-simulation/index.md)
