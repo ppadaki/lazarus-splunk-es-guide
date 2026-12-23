@@ -3,7 +3,7 @@
 This is the topology shown in the dCloud guide, with the systems used in this walkthrough highlighted. The highlighted assets are Kali 1 and Kali 2, the Slate endpoint, FTD-72, and the Splunk host.
 
 <div class="topology-reference" role="group" aria-label="dCloud lab topology with Kali, Slate, FTD-72, and Splunk highlighted">
-  <img src="assets/dcloud-topology-reference.png" alt="The dCloud lab topology. Highlighted systems: Kali 1 and Kali 2 in L2-VLAN-1, Slate in L2-VLAN-9, FTD-72, and ubuntu-splunk. The original topology and connections are preserved." />
+  <img src="../assets/dcloud-topology-reference.png" alt="The dCloud lab topology. Highlighted systems: Kali 1 and Kali 2 in L2-VLAN-1, Slate in L2-VLAN-9, FTD-72, and ubuntu-splunk. The original topology and connections are preserved." />
   <span class="topology-mark topology-kali-one" aria-hidden="true"></span>
   <span class="topology-mark topology-kali-two" aria-hidden="true"></span>
   <span class="topology-mark topology-slate" aria-hidden="true"></span>
