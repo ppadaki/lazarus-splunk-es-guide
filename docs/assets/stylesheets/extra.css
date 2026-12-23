@@ -12,49 +12,46 @@
 }
 
 .lazarus-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
-  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
   align-items: center;
-  min-height: 28rem;
+  min-height: 0;
   margin: 1rem 0 3rem;
-  padding: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(1.5rem, 5vw, 3rem);
   overflow: hidden;
   color: #f7f8ff;
   background: radial-gradient(circle at 72% 45%, #183052 0, #0b172c 48%, #071123 100%);
   border: 1px solid #24446c;
   border-radius: 1.1rem;
+  text-align: center;
 }
 
 .lazarus-hero h1 {
-  max-width: 12ch;
-  margin: 0.35rem 0 1rem;
+  max-width: 24ch;
+  margin: 0;
   color: inherit;
   font-size: clamp(2.3rem, 5vw, 4rem);
   line-height: 1.05;
 }
 
-.lazarus-hero-copy > p:not(.eyebrow) {
-  max-width: 38rem;
-  color: #c4cbe0;
-  font-size: 1.1rem;
-}
-
-.lazarus-hero .eyebrow {
-  color: #55dcf5;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+.lazarus-hero-copy {
+  width: 100%;
 }
 
 .lazarus-hero-image {
   display: block;
-  width: 100%;
-  aspect-ratio: 16 / 10;
+  width: min(100%, 58rem);
+  max-height: 34rem;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   border: 1px solid #2a5279;
   border-radius: 0.85rem;
   box-shadow: 0 1.25rem 3rem #0006, 0 0 2.5rem #00bdeb22;
+}
+
+.lazarus-hero-button {
+  margin-top: 0.25rem;
 }
 
 .scenario-tabs {
@@ -89,7 +86,7 @@
 }
 
 @media (max-width: 760px) {
-  .lazarus-hero { grid-template-columns: 1fr; }
+  .lazarus-hero { gap: 1.25rem; }
   .lazarus-hero-image { max-height: 15rem; }
   .scenario-tabs { margin-right: -0.4rem; }
 }
