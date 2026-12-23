@@ -1,7 +1,7 @@
 site_name: Splunk Enterprise Instant Demo
 site_description: An instant demo walkthrough for Splunk Enterprise Security using the Lazarus scenario.
 site_author: Cisco
-site_url: https://ppadaki.github.io/lazarus-splunk-es-guide/
+site_url: https://d3cadmhpqakny6.cloudfront.net/lazarus-splunk-es-guide/
 copyright: Copyright © 2026 Cisco
 
 theme:

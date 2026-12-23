@@ -15,6 +15,6 @@ mkdocs serve
 
 Source repository: [ppadaki/lazarus-splunk-es-guide](https://github.com/ppadaki/lazarus-splunk-es-guide).
 
-The source repository is public and the guide is published with GitHub Pages at https://ppadaki.github.io/lazarus-splunk-es-guide/.
+The guide is published at https://d3cadmhpqakny6.cloudfront.net/lazarus-splunk-es-guide/.
 
 Screenshots are grouped in `docs/assets/screenshots/` by the guide step where they appear.
