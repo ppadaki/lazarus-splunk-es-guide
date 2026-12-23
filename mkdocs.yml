@@ -68,8 +68,9 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Introduction: introduction.md
-  - Topology: topology.md
+  - Introduction:
+      - Overview: introduction.md
+      - Topology: topology.md
   - Splunk Enterprise Instant Demo:
       - Demo overview: lazarus-simulation/index.md
       - Task 1 · Identify the Finding Group: lazarus-simulation/tasks/task-01-identify-the-finding-group/index.md
