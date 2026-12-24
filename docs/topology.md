@@ -1,18 +1,16 @@
 # Topology
 
-This is the topology shown in the dCloud guide, with the systems used in this walkthrough highlighted. The highlighted assets are Kali 1 and Kali 2, the Slate endpoint, FTD-72, and the Splunk host.
+The diagram below is the dCloud lab topology, annotated to call out the systems and services relevant to this walkthrough. The orange boxes and labels identify the attacker subnet, the endpoint assets, the network controls, and the security monitoring portfolio.
 
-<div class="topology-reference" role="group" aria-label="dCloud lab topology with Kali, Slate, FTD-72, and Splunk highlighted">
-  <img src="../assets/dcloud-topology-reference.png" alt="The dCloud lab topology. Highlighted systems: Kali 1 and Kali 2 in L2-VLAN-1, Slate in L2-VLAN-9, FTD-72, and ubuntu-splunk. The original topology and connections are preserved." />
-  <span class="topology-mark topology-kali-one" aria-hidden="true"></span>
-  <span class="topology-mark topology-kali-two" aria-hidden="true"></span>
-  <span class="topology-mark topology-slate" aria-hidden="true"></span>
-  <span class="topology-mark topology-ftd" aria-hidden="true"></span>
-  <span class="topology-mark topology-splunk" aria-hidden="true"></span>
-</div>
+![Annotated dCloud lab topology showing Kali hosts in the attacker subnet; Slate and its endpoint services; the CSR and L2 firewall; and the security portfolio, including Splunk, SNA, FMC, CTB, and Endace.](assets/dcloud-topology-reference.png)
 
-**Highlighted assets:** Kali 1 and Kali 2 are in the attacker segment; Slate is in L2-VLAN-9; FTD-72 and ubuntu-splunk are shown in their original dCloud positions. The Cisco Secure Client (CSC) app on Slate runs EVM and NVM. Source: [dCloud guide](https://d3cadmhpqakny6.cloudfront.net/about-this-demo/).
+### Reading the topology
 
-The screenshot preserves the dCloud topology layout and links. It is an environment overview, so use the live lab to confirm current service state and connectivity.
+- **Attacker subnet:** Kali 1 and Kali 2 are grouped in the attacker subnet. They are the lab's attacker-side hosts.
+- **Assets:** This section includes Slate and other lab endpoints. Slate runs Cisco Secure Client (CSC), with EVM and NVM, as well as Secure Access Umbrella, Cisco Secure Endpoint, and a Splunk Universal Forwarder, as labeled in the diagram.
+- **Network path and segmentation:** The CSR and L2 firewall connect the lab segments. The VLAN labels show how systems are separated across the environment; the connecting lines show the topology links.
+- **Security portfolio:** The blue teaming area groups monitoring and security components, including Splunk, Secure Network Analytics (SNA), FMC, Cisco Telemetry Broker (CTB), and Endace.
+
+Use the diagram to orient yourself to where the Slate endpoint, Kali hosts, firewall, and monitoring tools sit in the lab. The connections describe the environment layout; they do not by themselves prove an attack path or show that a service is currently active. Source: [dCloud guide](https://d3cadmhpqakny6.cloudfront.net/about-this-demo/).
 
 [:octicons-arrow-right-24: Continue to the Lazarus simulation](lazarus-simulation/index.md)
