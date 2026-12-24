@@ -2,7 +2,9 @@
 
 The diagram below is the dCloud lab topology, annotated to call out the systems and services relevant to this walkthrough. The orange boxes and labels identify the attacker subnet, the endpoint assets, the network controls, and the security monitoring portfolio.
 
-![Annotated dCloud lab topology showing Kali hosts in the attacker subnet; Slate and its endpoint services; the CSR and L2 firewall; and the security portfolio, including Splunk, SNA, FMC, CTB, and Endace.](assets/dcloud-topology-reference.png)
+![Annotated dCloud lab topology showing Kali hosts in the attacker subnet; Slate and its endpoint services; the CSR and L2 firewall; and the security portfolio, including Splunk, SNA, FMC, CTB, and Endace.](assets/dcloud-topology-annotated.png)
+
+[Open the full-size annotated topology](assets/dcloud-topology-annotated.png) to read the labels more clearly.
 
 ### Reading the topology
 
